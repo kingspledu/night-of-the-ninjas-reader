@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Night of the Ninjas — Complete Production &amp; Reproduction Hub</title>
+<style>
+  :root {
+    --bg: #0f1218; --surface: #171b24; --surface-2: #222735;
+    --text: #f0eee9; --muted: #a4a096; --border: #2e3545;
+    --accent: #7a9ee6; --accent-soft: rgba(122, 158, 230, 0.16);
+    --gold: #e5b869; --green: #4ecb8d;
+  }
+  [data-theme="light"] {
+    --bg: #f6f3eb; --surface: #ffffff; --surface-2: #ece7da;
+    --text: #1c1a17; --muted: #655f54; --border: #dcd5c5;
+    --accent: #2c4f8c; --accent-soft: rgba(44, 79, 140, 0.12);
+    --gold: #8c5d12; --green: #1f8a55;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans KR", sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+  header { position: sticky; top: 0; z-index: 40; background: color-mix(in srgb, var(--surface) 92%, transparent); backdrop-filter: blur(10px); border-bottom: 1px solid var(--border); }
+  .topbar { max-width: 1240px; margin: 0 auto; padding: 12px 20px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; }
+  .brand { font-weight: 800; font-size: 1.02rem; display: flex; align-items: center; gap: 8px; }
+  .pill-badge { background: var(--accent); color: #fff; padding: 2px 9px; border-radius: 999px; font-size: 0.72rem; font-weight: 700; }
+  .nav { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  .btn { border: 1px solid var(--border); background: var(--surface-2); color: var(--text); padding: 7px 14px; border-radius: 999px; font-size: 0.84rem; font-weight: 600; text-decoration: none; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; }
+  .btn:hover { border-color: var(--accent); color: var(--accent); }
+  .btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+  main { max-width: 1240px; margin: 0 auto; padding: 28px 20px 72px; }
+  .hero { background: var(--surface); border: 1px solid var(--border); border-radius: 20px; padding: 28px 30px; margin-bottom: 26px; }
+  .hero h1 { margin: 0 0 8px; font-size: 1.75rem; letter-spacing: -0.02em; }
+  .hero p { margin: 0; color: var(--muted); font-size: 0.96rem; }
+  .hero-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+  .metrics { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 14px; margin-bottom: 28px; }
+  .metric { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 18px 20px; }
+  .metric-val { font-size: 1.55rem; font-weight: 800; color: var(--accent); }
+  .metric-label { font-size: 0.84rem; color: var(--muted); margin-top: 4px; }
+  h2.sec-title { font-size: 1.25rem; margin: 30px 0 14px; display: flex; align-items: center; gap: 8px; }
+  .code-panel { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; overflow: hidden; }
+  .code-tabs { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; padding: 10px 14px; background: var(--surface-2); border-bottom: 1px solid var(--border); gap: 8px; }
+  .tab-list { display: flex; flex-wrap: wrap; gap: 6px; }
+  .ctab { border: 1px solid var(--border); background: transparent; color: var(--text); padding: 6px 12px; border-radius: 999px; font-size: 0.82rem; font-weight: 700; cursor: pointer; }
+  .ctab.active { background: var(--accent); border-color: var(--accent); color: #fff; }
+  pre.code-body { margin: 0; padding: 18px 20px; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.82rem; line-height: 1.55; white-space: pre-wrap; word-break: break-word; max-height: 460px; overflow-y: auto; color: var(--text); }
+  .res-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(360px, 1fr)); gap: 16px; }
+  .res-box { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 18px 20px; }
+  .res-box h3 { margin: 0 0 12px; font-size: 1rem; color: var(--gold); }
+  .res-item { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 8px 0; border-bottom: 1px solid var(--border); font-size: 0.84rem; }
+  .res-item:last-child { border-bottom: none; }
+  .res-item a { color: var(--accent); text-decoration: none; font-weight: 700; }
+  .res-item a:hover { text-decoration: underline; }
+  .res-desc { color: var(--muted); font-size: 0.78rem; }
+</style>
+</head>
+<body>
+<header>
+  <div class="topbar">
+    <div class="brand">
+      <span>🥷 Night of the Ninjas</span>
+      <span class="pill-badge">Production &amp; Reproduction Hub</span>
+    </div>
+    <nav class="nav">
+      <a class="btn primary" href="index.html">📖 읽기 웹사이트 (930장면)</a>
+      <a class="btn" href="consistency.html">🎭 일관성 바이블 (22종)</a>
+      <a class="btn" href="https://kingspledu.github.io/ninjas-and-samurai-reader/" target="_blank">📚 Fact Tracker 연계 ↗</a>
+      <a class="btn" href="https://github.com/kingspledu/night-of-the-ninjas-reader" target="_blank" rel="noopener">💻 GitHub 저장소 ↗</a>
+      <button class="btn" id="themeToggle">☀️ 라이트</button>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <h1>Magic Tree House #5: <em>Night of the Ninjas</em> — 전체 제작 기록 &amp; 100% 재현 허브</h1>
+    <p>원문 소설 10장 930문장을 1문장 1삽화 · 초역동 시네마틱 화각으로 전면 재제작하고, 기존 <em>Fact Tracker: Ninjas and Samurai</em>와 세계관을 100% 연계했습니다. 잭·애니의 원문 맞춤 복장(애니 캥거루 포켓·끈 달린 후드, 잭 긴 바지·후드)과 4단계 복장 상태 연속성을 모든 장면에 반영했습니다.</p>
+    <div class="hero-actions">
+      <a class="btn primary" href="index.html">📖 가로모드 리더 바로 체험하기</a>
+      <a class="btn" href="consistency.html">🎭 소설 신규 14종 + FT연계 8종 시트 보기</a>
+      <a class="btn" href="https://kingspledu.github.io/ninjas-and-samurai-reader/" target="_blank">📚 Fact Tracker: Ninjas &amp; Samurai ↗</a>
+      <a class="btn" href="docs/flow_pipeline_v4.md" target="_blank">⚡ 생성 지침 v4 원문</a>
+    </div>
+  </section>
+
+  <section class="metrics">
+    <div class="metric"><div class="metric-val">10장 · 930문장</div><div class="metric-label">전권 1문장 1삽화 + 원본 책 챕터·쪽수(p.1~69) 배지</div></div>
+    <div class="metric"><div class="metric-val">22종 (신규14 + FT8)</div><div class="metric-label">원문 맞춤 잭·애니 복장 + 피넛·닌자·동굴 + FT 연계</div></div>
+    <div class="metric"><div class="metric-val">930 / 930 (1:1)</div><div class="metric-label">155장 3×2 시트 · 640×640 초역동 시네마틱 화각</div></div>
+    <div class="metric"><div class="metric-val">0% / 0% / 10/10</div><div class="metric-label">워터마크 침범 · 연속 동일 화각 · Flow 10계정 정리</div></div>
+  </section>
+
+  <h2 class="sec-title">📋 바로 복사해서 재현하는 마스터 지침 &amp; 자동화 코드</h2>
+  <section class="code-panel">
+    <div class="code-tabs">
+      <div class="tab-list">
+        <button class="ctab active" data-doc="v4">⚡ 생성 지침 v4 (결정판)</button>
+        <button class="ctab" data-doc="v3">📌 생성 지침 v3</button>
+        <button class="ctab" data-doc="runner">🤖 Aside 10계정 JS 러너</button>
+      </div>
+      <button class="btn primary" id="copyCodeBtn">📋 현재 내용 복사</button>
+    </div>
+    <pre class="code-body" id="codeViewer">불러오는 중...</pre>
+  </section>
+
+  <h2 class="sec-title">🗂️ 전체 재현 리소스 · 데이터 · 스크립트 디렉토리</h2>
+  <section class="res-grid">
+    <div class="res-box">
+      <h3>📊 검증된 데이터셋 &amp; 프롬프트 (data/ · docs/)</h3>
+      <div class="res-item"><div><a href="data/book_text.json" target="_blank">data/book_text.json</a><div class="res-desc">원문 10장 930문장 순수 텍스트 + 쪽수(p.1~69) JSON</div></div><span>JSON</span></div>
+      <div class="res-item"><div><a href="data/characters.json" target="_blank">data/characters.json</a><div class="res-desc">소설 신규 7명 + Fact Tracker 연계 4명 캐릭터 마스터</div></div><span>JSON</span></div>
+      <div class="res-item"><div><a href="data/backgrounds.json" target="_blank">data/backgrounds.json</a><div class="res-desc">소설 신규 6곳 + Fact Tracker 연계 4곳 배경 마스터</div></div><span>JSON</span></div>
+      <div class="res-item"><div><a href="data/scenes.json" target="_blank">data/scenes.json</a><div class="res-desc">전권 930장면 4단계 복장 상태 + 8종 초역동 화각</div></div><span>JSON</span></div>
+      <div class="res-item"><div><a href="data/scene_sheets_3x2.json" target="_blank">data/scene_sheets_3x2.json</a><div class="res-desc">155시트 3×2(6패널 1:1 + 우측 16% 순백 여백) 프롬프트</div></div><span>JSON</span></div>
+    </div>
+    <div class="res-box">
+      <h3>🐍 자동화 · 분할 · QA 파이썬 스크립트 (scripts/)</h3>
+      <div class="res-item"><div><a href="https://github.com/kingspledu/night-of-the-ninjas-reader/blob/main/scripts/parse_mth05_html.py" target="_blank">scripts/parse_mth05_html.py</a><div class="res-desc">원문 13파트 930문장 추출 및 원본 쪽수 매핑</div></div><span>PY</span></div>
+      <div class="res-item"><div><a href="https://github.com/kingspledu/night-of-the-ninjas-reader/blob/main/scripts/build_ninjas_novel_master.py" target="_blank">scripts/build_ninjas_novel_master.py</a><div class="res-desc">신규 14종 일관성 시트 + Fact Tracker 연계 통합 빌더</div></div><span>PY</span></div>
+      <div class="res-item"><div><a href="https://github.com/kingspledu/night-of-the-ninjas-reader/blob/main/scripts/build_nn_scenes_3x2.py" target="_blank">scripts/build_nn_scenes_3x2.py</a><div class="res-desc">930문장 4단계 복장 상태 · 초역동 8화각 · 155시트 빌더</div></div><span>PY</span></div>
+      <div class="res-item"><div><a href="https://github.com/kingspledu/night-of-the-ninjas-reader/blob/main/scripts/auto_crop_3x2.py" target="_blank">scripts/auto_crop_3x2.py</a><div class="res-desc">우측 여백 절단 + 3×2 흰 구분선 감지 640×640 분할</div></div><span>PY</span></div>
+      <div class="res-item"><div><a href="https://github.com/kingspledu/night-of-the-ninjas-reader/blob/main/scripts/final_qa.py" target="_blank">scripts/final_qa.py</a><div class="res-desc">930장면 640×640·연속 화각 중복·여백 자동 보정 QA</div></div><span>PY</span></div>
+      <div class="res-item"><div><a href="https://github.com/kingspledu/night-of-the-ninjas-reader/blob/main/scripts/verify_live_all.py" target="_blank">scripts/verify_live_all.py</a><div class="res-desc">GitHub Pages 라이브 930장면 + 22일관성 시트 HTTP 200 검증</div></div><span>PY</span></div>
+    </div>
+  </section>
+</main>
+
+<script>
+const themeBtn = document.getElementById('themeToggle');
+const saved = localStorage.getItem('nn_hub_theme') || 'dark';
+document.documentElement.setAttribute('data-theme', saved);
+themeBtn.textContent = saved === 'dark' ? '☀️ 라이트' : '🌙 다크';
+themeBtn.onclick = () => {
+  const next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+  document.documentElement.setAttribute('data-theme', next);
+  localStorage.setItem('nn_hub_theme', next);
+  themeBtn.textContent = next === 'dark' ? '☀️ 라이트' : '🌙 다크';
+};
+const DOC_URLS = { v4: 'docs/flow_pipeline_v4.md', v3: 'docs/flow_pipeline_v3.md', runner: 'docs/aside_flow_runner_v4.js' };
+const cache = {};
+const viewer = document.getElementById('codeViewer');
+async function loadDoc(key) {
+  document.querySelectorAll('.ctab').forEach(b => b.classList.toggle('active', b.dataset.doc === key));
+  if (cache[key]) { viewer.textContent = cache[key]; return; }
+  viewer.textContent = '불러오는 중...';
+  try { const r = await fetch(DOC_URLS[key] + '?v=930'); cache[key] = await r.text(); viewer.textContent = cache[key]; }
+  catch (e) { viewer.textContent = '파일을 불러오지 못했습니다: ' + DOC_URLS[key]; }
+}
+document.querySelectorAll('.ctab').forEach(b => { b.onclick = () => loadDoc(b.dataset.doc); });
+document.getElementById('copyCodeBtn').onclick = function() {
+  navigator.clipboard.writeText(viewer.textContent).then(() => { const old = this.textContent; this.textContent = '✓ 복사 완료!'; setTimeout(() => (this.textContent = old), 1500); });
+};
+loadDoc('v4');
+</script>
+</body>
+</html>
