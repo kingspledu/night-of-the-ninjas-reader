@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Night of the Ninjas — Character &amp; Background Consistency Bible (Fact Tracker Linked)</title>
+<style>
+  :root {
+    --bg: #f4f1ea;
+    --surface: #ffffff;
+    --surface-2: #eae5d9;
+    --text: #1b1a17;
+    --muted: #5c574d;
+    --border: #d9d2c2;
+    --accent: #9e6b21;
+    --accent-soft: rgba(158, 107, 33, 0.12);
+    --gold: #a67628;
+    --shadow: 0 6px 24px rgba(20, 24, 30, 0.08);
+  }
+  [data-theme="dark"] {
+    --bg: #10141a;
+    --surface: #181e27;
+    --surface-2: #222a36;
+    --text: #f0eee9;
+    --muted: #9ea5b0;
+    --border: #2d3746;
+    --accent: #d9a441;
+    --accent-soft: rgba(217, 164, 65, 0.16);
+    --gold: #dfb25b;
+    --shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans KR", sans-serif; background: var(--bg); color: var(--text); line-height: 1.55; }
+  header { position: sticky; top: 0; z-index: 40; background: color-mix(in srgb, var(--surface) 92%, transparent); backdrop-filter: blur(10px); border-bottom: 1px solid var(--border); }
+  .topbar { max-width: 1360px; margin: 0 auto; padding: 12px 20px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 1.05rem; }
+  .brand-badge { background: var(--accent); color: #fff; padding: 3px 9px; border-radius: 999px; font-size: 0.72rem; letter-spacing: 0.04em; text-transform: uppercase; }
+  .nav-tabs { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+  .tab-btn, .util-btn { border: 1px solid var(--border); background: var(--surface-2); color: var(--text); padding: 7px 14px; border-radius: 999px; font-size: 0.86rem; font-weight: 600; cursor: pointer; text-decoration: none; transition: all 0.15s ease; }
+  .tab-btn.active { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .tab-btn:hover:not(.active), .util-btn:hover { border-color: var(--accent); }
+  main { max-width: 1360px; margin: 0 auto; padding: 24px 20px 64px; }
+  .hero { background: var(--surface); border: 1px solid var(--border); border-radius: 18px; padding: 24px 26px; box-shadow: var(--shadow); margin-bottom: 24px; }
+  .hero h1 { margin: 0 0 8px; font-size: 1.65rem; letter-spacing: -0.02em; }
+  .hero p { margin: 0; color: var(--muted); font-size: 0.95rem; }
+  .stats-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+  .stat-pill { background: var(--surface-2); border: 1px solid var(--border); border-radius: 12px; padding: 8px 14px; font-size: 0.85rem; font-weight: 600; }
+  .stat-pill strong { color: var(--accent); }
+  .filter-bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: space-between; margin-bottom: 18px; }
+  .filter-group { display: flex; flex-wrap: wrap; gap: 6px; }
+  .filter-chip { border: 1px solid var(--border); background: var(--surface); color: var(--text); padding: 6px 13px; border-radius: 999px; font-size: 0.83rem; font-weight: 600; cursor: pointer; }
+  .filter-chip.active { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); }
+  .search-input { border: 1px solid var(--border); background: var(--surface); color: var(--text); padding: 8px 14px; border-radius: 999px; font-size: 0.88rem; min-width: 240px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(380px, 1fr)); gap: 20px; }
+  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; overflow: hidden; box-shadow: var(--shadow); display: flex; flex-direction: column; }
+  .card-img-wrap { position: relative; aspect-ratio: 16 / 9; background: #141820; cursor: zoom-in; overflow: hidden; }
+  .card-img-wrap img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.25s ease; }
+  .card-img-wrap:hover img { transform: scale(1.02); }
+  .card-body { padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
+  .card-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; }
+  .card-title { margin: 0; font-size: 1.08rem; font-weight: 800; }
+  .badge { display: inline-block; padding: 3px 9px; border-radius: 999px; font-size: 0.74rem; font-weight: 700; background: var(--accent-soft); color: var(--accent); white-space: nowrap; }
+  .meta-line { font-size: 0.82rem; color: var(--muted); display: flex; flex-wrap: wrap; gap: 10px; }
+  .hist-note { font-size: 0.84rem; color: var(--text); background: var(--surface-2); border-left: 3px solid var(--gold); padding: 8px 10px; border-radius: 6px; }
+  .token-box { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.76rem; color: var(--muted); background: var(--surface-2); border: 1px solid var(--border); border-radius: 8px; padding: 8px 10px; max-height: 76px; overflow-y: auto; }
+  .card-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; padding-top: 4px; }
+  .btn-sm { border: 1px solid var(--border); background: var(--surface-2); color: var(--text); padding: 6px 11px; border-radius: 8px; font-size: 0.78rem; font-weight: 600; cursor: pointer; text-decoration: none; }
+  .btn-sm:hover { border-color: var(--accent); color: var(--accent); }
+  .pages-list { display: flex; flex-wrap: wrap; gap: 4px; }
+  .page-tag { font-size: 0.73rem; padding: 2px 7px; border-radius: 6px; background: var(--surface-2); border: 1px solid var(--border); color: var(--text); text-decoration: none; }
+  .lineup-card { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; overflow: hidden; box-shadow: var(--shadow); margin-bottom: 24px; }
+  .lineup-card h2 { margin: 0; padding: 16px 20px; font-size: 1.12rem; border-bottom: 1px solid var(--border); }
+  .lineup-card img { width: 100%; display: block; cursor: zoom-in; }
+  .scale-chart { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 20px; box-shadow: var(--shadow); }
+  .scale-bars { display: flex; align-items: flex-end; gap: 8px; height: 240px; padding-top: 24px; overflow-x: auto; }
+  .bar-col { flex: 1 0 42px; display: flex; flex-direction: column; align-items: center; height: 100%; justify-content: flex-end; gap: 5px; }
+  .bar-val { font-size: 0.72rem; font-weight: 700; color: var(--accent); }
+  .bar-fill { width: 24px; border-radius: 6px 6px 0 0; background: linear-gradient(180deg, var(--accent), var(--gold)); }
+  .bar-name { font-size: 0.68rem; color: var(--muted); text-align: center; writing-mode: vertical-rl; transform: rotate(180deg); max-height: 82px; overflow: hidden; }
+  .rules-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(310px, 1fr)); gap: 16px; }
+  .rule-card { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 16px 18px; box-shadow: var(--shadow); }
+  .rule-card h3 { margin: 0 0 6px; font-size: 0.98rem; color: var(--accent); }
+  .rule-card p { margin: 0; font-size: 0.86rem; color: var(--muted); }
+  .lightbox { position: fixed; inset: 0; background: rgba(10, 12, 16, 0.92); z-index: 100; display: none; align-items: center; justify-content: center; padding: 20px; }
+  .lightbox.open { display: flex; }
+  .lightbox img { max-width: 96vw; max-height: 88vh; object-fit: contain; border-radius: 10px; box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6); }
+  .lightbox-close { position: fixed; top: 18px; right: 22px; background: rgba(255, 255, 255, 0.14); color: #fff; border: 1px solid rgba(255, 255, 255, 0.28); border-radius: 999px; padding: 8px 16px; font-weight: 700; cursor: pointer; }
+  .lightbox-caption { position: fixed; bottom: 18px; left: 50%; transform: translateX(-50%); background: rgba(0, 0, 0, 0.72); color: #fff; padding: 8px 16px; border-radius: 999px; font-size: 0.88rem; }
+  .hidden { display: none !important; }
+  @media (max-width: 640px) { .grid { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="topbar">
+    <div class="brand">
+      <span>🥷 Night of the Ninjas</span>
+      <span class="brand-badge">Consistency Bible</span>
+    </div>
+    <nav class="nav-tabs">
+      <button class="tab-btn active" data-view="characters">캐릭터 (11 · 신규 7 + FT연계 4)</button>
+      <button class="tab-btn" data-view="lineups">키 비교 라인업 (1)</button>
+      <button class="tab-btn" data-view="backgrounds">배경 4뷰 (10 · 신규 6 + FT연계 4)</button>
+      <button class="tab-btn" data-view="history">역사 고증 규칙</button>
+      <a class="util-btn" href="index.html">📖 읽기 웹사이트 ↗</a>
+      <a class="util-btn" href="https://kingspledu.github.io/ninjas-and-samurai-reader/" target="_blank">📚 Fact Tracker 연계 ↗</a>
+      <a class="util-btn" href="hub.html">📦 제작 허브</a>
+      <button class="util-btn" id="themeBtn">☀️ 라이트 모드</button>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <h1>Magic Tree House #5: <em>Night of the Ninjas</em> — Fact Tracker 연계 캐릭터·배경 일관성 바이블</h1>
+    <p>기존 검증 115쪽 원문 텍스트 추출 기반 전수 추출 기반 · 실사 35mm Kodak 필름 고정 · 소설 원문 10장 930문장 대조 · Fact Tracker: Ninjas and Samurai 세계관 100% 연계 (22종 통합 시트)</p>
+    <div class="stats-row">
+      <div class="stat-pill">등장인물 시트: <strong>11명 (소설 신규 7 + FT연계 4)</strong></div>
+      <div class="stat-pill">키 비교 라인업: <strong>1종 (182cm → 122cm + Peanut)</strong></div>
+      <div class="stat-pill">핵심 배경 4뷰 시트: <strong>10곳 (소설 신규 6 + FT연계 4)</strong></div>
+      <div class="stat-pill">역사 고증 QA: <strong>원문 100% 복장 대조(애니 캥거루 포켓·끈 달린 후드, 잭 긴 바지·후드) · 4단계 복장 상태 연속성 · Fact Tracker 세계관 연계</strong></div>
+    </div>
+  </section>
+
+  <section id="view-characters">
+    <div class="filter-bar">
+      <div class="filter-group" id="charFilters"></div>
+      <input type="search" class="search-input" id="charSearch" placeholder="캐릭터 이름 · 시대 · 복식 검색..." />
+    </div>
+    <div class="grid" id="charGrid"></div>
+  </section>
+
+  <section id="view-lineups" class="hidden">
+    <div class="lineup-card">
+      <h2>Height Lineup 1 — Pharaohs, Priests &amp; Explorers (175cm → 168cm, 좌→우 내림차순)</h2>
+      <img src="assets/lineups/nn_lineup_novel_cast.jpg" alt="Height Lineup 1" data-lightbox="assets/lineups/nn_lineup_novel_cast.jpg" data-caption="Height Lineup 1 — Pharaohs, Priests &amp; Explorers (175cm → 168cm)" />
+    </div>
+    <div class="lineup-card">
+      <h2>Height Lineup 2 — Royals, Artisans, Villagers &amp; Guides (168cm → 122cm, 좌→우 내림차순)</h2>
+      <img src="assets/lineups/lineup_2_castle_life_guides.jpg" alt="Height Lineup 2" data-lightbox="assets/lineups/lineup_2_castle_life_guides.jpg" data-caption="Height Lineup 2 — Royals, Artisans, Villagers &amp; Guides (168cm → 122cm)" />
+    </div>
+    <div class="scale-chart">
+      <h2 style="margin:0 0 8px;font-size:1.08rem;">등장인물 신장(cm) 비교 스케일표</h2>
+      <div class="scale-bars" id="scaleBars"></div>
+    </div>
+  </section>
+
+  <section id="view-backgrounds" class="hidden">
+    <div class="filter-bar">
+      <div class="filter-group" id="bgFilters"></div>
+      <input type="search" class="search-input" id="bgSearch" placeholder="배경 이름 · 시대 · 성채/전장 검색..." />
+    </div>
+    <div class="grid" id="bgGrid"></div>
+  </section>
+
+  <section id="view-history" class="hidden">
+    <div class="rules-grid">
+      <div class="rule-card"><h3>1. 잭 &amp; 애니 소설 원문 100% 맞춤 복장</h3><p>기존 Fact Tracker의 얼굴·신장(130cm/122cm)은 그대로 계승하고, 원문 핵심 단서에 맞춰 잭은 네이비 풀오버 후드티·긴 카키 바지·탄색 배낭, 애니는 생쥐 Peanut이 들어가는 캥거루 포켓·끈 달린 세이지그린 후드티·청바지·흰 운동화/양말로 제작했습니다.</p></div>
+      <div class="rule-card"><h3>2. 4단계 복장 상태 연속성 자동 반영</h3><p>Ch.1~4 초(마른 상태·포켓 속 Peanut) → Ch.4 후~6(계곡 도하 후 젖은 운동화) → Ch.7(둘 다 후드 쓰고 끈 묶음) → Ch.8~10(잭 흠뻑 젖음·후드 벗음·Ch.10 애니 양말 침대)을 전 문장에 자동 연동했습니다.</p></div>
+      <div class="rule-card"><h3>3. Fact Tracker: Ninjas and Samurai 세계관 연계</h3><p>사무라이 전사·다이묘·닌자 시노비·고대 일본 산촌·이가 닌자 마을 등 기존 Fact Tracker의 검수 완료 시트를 직접 연계해 소설과 논픽션이 하나의 실사 세계관으로 이어집니다.</p></div>
+      <div class="rule-card"><h3>4. 초역동적 시네마틱 8종 화각 (중복 0%)</h3><p>익스트림 로우앵글·버즈아이 부감·더치 틸트·달빛 역광 실루엣·매크로 클로즈업 등 8종 영화적 화각을 연속 중복 0%로 배분해 밤산행과 추격전의 긴장감을 극대화했습니다.</p></div>
+    </div>
+  </section>
+</main>
+
+<div class="lightbox" id="lightbox" onclick="closeLightbox(event)">
+  <button class="lightbox-close" onclick="closeLightbox(event, true)">✕ 닫기</button>
+  <img id="lightboxImg" src="" alt="" />
+  <div class="lightbox-caption" id="lightboxCap"></div>
+</div>
+
+<script src="data/consistency_bundle.js?v=1"></script>
+<script>
+const chars = window.CONSISTENCY_DATA.characters;
+const bgs = window.CONSISTENCY_DATA.backgrounds;
+let activeCharGroup = 'ALL';
+let activeBgEra = 'ALL';
+
+const themeBtn = document.getElementById('themeBtn');
+const savedTheme = localStorage.getItem('nn_cons_theme') || 'dark';
+document.documentElement.setAttribute('data-theme', savedTheme);
+themeBtn.textContent = savedTheme === 'dark' ? '☀️ 라이트 모드' : '🌙 다크 모드';
+themeBtn.onclick = () => {
+  const cur = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+  document.documentElement.setAttribute('data-theme', cur);
+  localStorage.setItem('nn_cons_theme', cur);
+  themeBtn.textContent = cur === 'dark' ? '☀️ 라이트 모드' : '🌙 다크 모드';
+};
+
+document.querySelectorAll('.tab-btn').forEach(btn => {
+  btn.onclick = () => {
+    document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    const view = btn.dataset.view;
+    ['characters', 'lineups', 'backgrounds', 'history'].forEach(v => {
+      document.getElementById('view-' + v).classList.toggle('hidden', v !== view);
+    });
+  };
+});
+
+function escHtml(s) {
+  return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+}
+function copyText(text, btn) {
+  navigator.clipboard.writeText(text).then(() => {
+    const old = btn.textContent;
+    btn.textContent = '✓ 복사됨';
+    setTimeout(() => (btn.textContent = old), 1400);
+  });
+}
+function openLightbox(src, cap) {
+  document.getElementById('lightboxImg').src = src;
+  document.getElementById('lightboxCap').textContent = cap;
+  document.getElementById('lightbox').classList.add('open');
+}
+function closeLightbox(e, force) {
+  if (force || e.target.id === 'lightbox') document.getElementById('lightbox').classList.remove('open');
+}
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLightbox(e, true); });
+
+document.addEventListener('click', e => {
+  const lb = e.target.closest('[data-lightbox]');
+  if (lb) { openLightbox(lb.dataset.lightbox, lb.dataset.caption || ''); return; }
+  const cp = e.target.closest('[data-copy-type]');
+  if (cp) {
+    const item = cp.dataset.copyType === 'char' ? chars.find(x => x.id === cp.dataset.copyId) : bgs.find(x => x.id === cp.dataset.copyId);
+    if (item) copyText(item.prompt_token, cp);
+  }
+});
+
+const charGroups = ['ALL', ...new Set(chars.map(c => c.group))];
+const cfEl = document.getElementById('charFilters');
+charGroups.forEach(g => {
+  const b = document.createElement('button');
+  b.className = 'filter-chip' + (g === 'ALL' ? ' active' : '');
+  b.textContent = g === 'ALL' ? `전체 (${chars.length})` : `${g} (${chars.filter(c => c.group === g).length})`;
+  b.onclick = () => {
+    activeCharGroup = g;
+    cfEl.querySelectorAll('.filter-chip').forEach(x => x.classList.remove('active'));
+    b.classList.add('active');
+    renderChars();
+  };
+  cfEl.appendChild(b);
+});
+
+function renderChars() {
+  const q = document.getElementById('charSearch').value.trim().toLowerCase();
+  const list = chars.filter(c => {
+    if (activeCharGroup !== 'ALL' && c.group !== activeCharGroup) return false;
+    if (!q) return true;
+    return (c.name + ' ' + c.era + ' ' + c.historical_notes + ' ' + c.prompt_token).toLowerCase().includes(q);
+  });
+  document.getElementById('charGrid').innerHTML = list.map(c => {
+    const imgPath = `assets/characters/${c.id}.jpg`;
+    const cap = `${c.name} (${c.height_cm}cm · ${c.era})`;
+    return `
+    <article class="card">
+      <div class="card-img-wrap" data-lightbox="${escHtml(imgPath)}" data-caption="${escHtml(cap)}">
+        <img loading="lazy" src="${escHtml(imgPath)}" alt="${escHtml(c.name)}" />
+      </div>
+      <div class="card-body">
+        <div class="card-head"><h3 class="card-title">${escHtml(c.name)}</h3><span class="badge">${c.height_cm} cm</span></div>
+        <div class="meta-line"><span>🏷️ ${escHtml(c.group)}</span><span>🕰️ ${escHtml(c.era)}</span><span>👤 ${escHtml(c.age)}</span></div>
+        <div class="hist-note">${escHtml(c.historical_notes)}</div>
+        <div class="token-box">${escHtml(c.prompt_token)}</div>
+        <div class="pages-list">
+          ${c.pages.slice(0, 10).map(p => `<a class="page-tag" href="index.html#page=${p}">p.${p}</a>`).join('')}
+          ${c.pages.length > 10 ? `<span class="page-tag">+${c.pages.length - 10}</span>` : ''}
+        </div>
+        <div class="card-actions">
+          <button class="btn-sm" data-copy-type="char" data-copy-id="${escHtml(c.id)}">📋 영문 토큰 복사</button>
+          <button class="btn-sm" data-lightbox="${escHtml(imgPath)}" data-caption="${escHtml(cap)}">🔍 고해상도 보기</button>
+        </div>
+      </div>
+    </article>`;
+  }).join('');
+}
+document.getElementById('charSearch').oninput = renderChars;
+renderChars();
+
+const sortedH = [...chars].sort((a, b) => b.height_cm - a.height_cm);
+document.getElementById('scaleBars').innerHTML = sortedH.map(c => {
+  const pct = Math.round(((c.height_cm - 100) / 96) * 100);
+  return `<div class="bar-col" title="${c.name}: ${c.height_cm}cm"><div class="bar-val">${c.height_cm}</div><div class="bar-fill" style="height:${Math.max(18, pct)}%"></div><div class="bar-name">${c.name.split('(')[0].trim()}</div></div>`;
+}).join('');
+
+const bgEras = ['ALL', 'Novel Exclusive (Night)', 'Fact Tracker Linked'];
+function matchEra(bg, cat) {
+  if (cat === 'ALL') return true;
+  if (cat === 'Fact Tracker Linked') return bg.source === 'fact_tracker';
+  return bg.source !== 'fact_tracker';
+}
+const bfEl = document.getElementById('bgFilters');
+bgEras.forEach(cat => {
+  const b = document.createElement('button');
+  b.className = 'filter-chip' + (cat === 'ALL' ? ' active' : '');
+  b.textContent = `${cat} (${bgs.filter(x => matchEra(x, cat)).length})`;
+  b.onclick = () => {
+    activeBgEra = cat;
+    bfEl.querySelectorAll('.filter-chip').forEach(x => x.classList.remove('active'));
+    b.classList.add('active');
+    renderBgs();
+  };
+  bfEl.appendChild(b);
+});
+
+function renderBgs() {
+  const q = document.getElementById('bgSearch').value.trim().toLowerCase();
+  const list = bgs.filter(b => {
+    if (!matchEra(b, activeBgEra)) return false;
+    if (!q) return true;
+    return (b.name + ' ' + b.era + ' ' + b.description + ' ' + b.prompt_token).toLowerCase().includes(q);
+  });
+  document.getElementById('bgGrid').innerHTML = list.map(b => {
+    const imgPath = `assets/backgrounds/${b.id}.jpg`;
+    const cap = `${b.name} (${b.era})`;
+    return `
+    <article class="card">
+      <div class="card-img-wrap" data-lightbox="${escHtml(imgPath)}" data-caption="${escHtml(cap)}">
+        <img loading="lazy" src="${escHtml(imgPath)}" alt="${escHtml(b.name)}" />
+      </div>
+      <div class="card-body">
+        <div class="card-head"><h3 class="card-title">${escHtml(b.name)}</h3><span class="badge">${escHtml(b.era)}</span></div>
+        <div class="hist-note">${escHtml(b.description)}</div>
+        <div class="token-box">${escHtml(b.prompt_token)}</div>
+        <div class="pages-list">${b.pages.map(p => `<a class="page-tag" href="index.html#page=${p}">p.${p}</a>`).join('')}</div>
+        <div class="card-actions">
+          <button class="btn-sm" data-copy-type="bg" data-copy-id="${escHtml(b.id)}">📋 영문 토큰 복사</button>
+          <button class="btn-sm" data-lightbox="${escHtml(imgPath)}" data-caption="${escHtml(cap)}">🔍 고해상도 보기</button>
+        </div>
+      </div>
+    </article>`;
+  }).join('');
+}
+document.getElementById('bgSearch').oninput = renderBgs;
+renderBgs();
+</script>
+</body>
+</html>

@@ -1,0 +1,150 @@
+{
+  "backgrounds": [
+    {
+      "id": "nn_bg01_treehouse_woods",
+      "name": "Frog Creek Woods & Magic Tree House",
+      "ko": "프로그 크릭 숲과 마법의 나무집",
+      "era": "Pennsylvania Twilight",
+      "pages": [
+        1,
+        2,
+        10
+      ],
+      "source": "new",
+      "description": "펜실베이니아 프로그 크릭 숲의 거대한 참나무 위 목조 나무집과 밧줄 사다리, 바닥의 빛나는 'M' 문양과 고서들.",
+      "prompt_token": "wooden Magic Tree House perched high in the branches of a giant oak tree in leafy Pennsylvania Frog Creek woods at dusky twilight, hanging rope ladder, cozy wooden interior floor with carved glowing letter M and scattered antique books"
+    },
+    {
+      "id": "nn_bg02_pine_forest_night",
+      "name": "Moonlit Japanese Mountain Pine Forest",
+      "ko": "달빛 비치는 일본 산악 소나무 숲",
+      "era": "Sengoku Japan (Night)",
+      "pages": [
+        2,
+        3,
+        4,
+        7,
+        9
+      ],
+      "source": "new",
+      "description": "안개와 은빛 달빛이 스며드는 고대 일본의 울창한 소나무·삼나무 산림과 좁은 밤산길.",
+      "prompt_token": "atmospheric ancient Japanese mountain pine and cedar forest at night illuminated by bright silver moonlight filtering through drifting mist, gnarled mossy pine trunks, shadowy forest floor with ferns and fallen needles"
+    },
+    {
+      "id": "nn_bg03_icy_stream",
+      "name": "Wild Icy Mountain Stream",
+      "ko": "거칠고 차가운 산악 계곡물",
+      "era": "Sengoku Japan (Night)",
+      "pages": [
+        4,
+        8
+      ],
+      "source": "new",
+      "description": "Ch.4 닌자들과의 도하 및 Ch.8 잭이 미끄러져 빠지는 거세고 얼음처럼 차가운 산악 급류와 이끼 낀 바위들.",
+      "prompt_token": "wide rushing icy Japanese mountain stream at night under silver moonlight, foaming white rapids swirling around dark wet granite boulders, overhanging mossy pine branches, cold mist rising from dark water"
+    },
+    {
+      "id": "nn_bg04_rocky_hillside",
+      "name": "Steep Rocky Mountain Hillside",
+      "ko": "가파른 바위 산비탈",
+      "era": "Sengoku Japan (Night)",
+      "pages": [
+        5,
+        7,
+        8
+      ],
+      "source": "new",
+      "description": "Ch.5 젖은 운동화로 숨 가쁘게 오르고, Ch.7 사무라이를 피해 기어 내려가는 가파른 일본 산악 바위 언덕.",
+      "prompt_token": "steep rocky Japanese mountain hillside at night under cool moonlight, jagged mossy stones, twisted dwarf pines, winding narrow dirt trail overlooking misty dark valley below"
+    },
+    {
+      "id": "nn_bg05_master_cave",
+      "name": "Ninja Master's Candlelit Mountain Cave",
+      "ko": "촛불 켜진 닌자 마스터의 동굴",
+      "era": "Sengoku Japan (Night)",
+      "pages": [
+        5,
+        6
+      ],
+      "source": "new",
+      "description": "Ch.5~6 닌자 마스터가 앉아 있는 암석 동굴. 따뜻한 촛불 불빛, 대나무 돗자리, 신비로운 고요함.",
+      "prompt_token": "secluded ancient Japanese mountain stone cave interior at night warmly lit by flickering beeswax candles in iron holders, woven tatami straw mat on rock floor, dramatic warm amber light contrasting with cool blue moonlight at cave mouth"
+    },
+    {
+      "id": "nn_bg06_samurai_valley_bridge",
+      "name": "Moonlit Valley & Narrow Fallen-Branch Bridge",
+      "ko": "사무라이 정찰 계곡과 좁은 통나무 다리",
+      "era": "Sengoku Japan (Night)",
+      "pages": [
+        7,
+        8,
+        9
+      ],
+      "source": "new",
+      "description": "Ch.7~9 사무라이 전사들이 횃불을 들고 순찰하는 계곡과, Ch.9 잭과 애니가 피넛을 따라 건너는 급류 위 좁은 나뭇가지 다리.",
+      "prompt_token": "dramatic moonlit Japanese mountain gorge at night with a narrow weathered fallen pine tree trunk spanning high across foaming icy rapids, distant warm flickering samurai patrol torches moving through misty valley trees"
+    },
+    {
+      "id": "bg_countryside_fuji",
+      "name": "Ancient Japanese Countryside & Mount Fuji",
+      "era": "Feudal Japan",
+      "pages": [
+        12,
+        13,
+        14,
+        15,
+        29,
+        44,
+        45
+      ],
+      "description": "[Fact Tracker: Ninjas and Samurai 연계] Panoramic volcanic mountain landscape with snow-capped Mount Fuji in the distance, terraced green rice paddies, dusty dirt country roads, and thatched-roof timber farmhouses.",
+      "prompt_token": "Feudal Japanese countryside with dusty earthen road winding past terraced emerald rice paddies, cedar groves, thatched-roof timber farmhouses, and snow-capped Mount Fuji rising through soft morning mist",
+      "source": "fact_tracker"
+    },
+    {
+      "id": "bg_iga_mountain_ninja_village",
+      "name": "Isolated Iga Mountain Ninja Village & Hilltop Fort",
+      "era": "Sengoku Period (15th–16th century)",
+      "pages": [
+        78,
+        79,
+        80,
+        81,
+        94,
+        105,
+        107
+      ],
+      "description": "[Fact Tracker: Ninjas and Samurai 연계] Remote fog-shrouded mountain valley surrounded by dense cedar forests, modest thatched farmhouses, outdoor bamboo balance-pole training yard, and earthen-walled hilltop timber fort.",
+      "prompt_token": "Remote fog-shrouded Iga mountain valley ringed by steep cedar-forested peaks, humble thatched wooden farmhouses, outdoor bamboo balance-pole and wooden-plank agility training yard, and a fortified wooden hilltop stronghold",
+      "source": "fact_tracker"
+    },
+    {
+      "id": "bg_moonlit_castle_rooftops",
+      "name": "Moonlit Castle Grounds & Tiled Rooftops",
+      "era": "Sengoku Period",
+      "pages": [
+        81,
+        82,
+        83,
+        89,
+        93,
+        100
+      ],
+      "description": "[Fact Tracker: Ninjas and Samurai 연계] Dark curved clay-tiled roofs, courtyard timber fences, shoji walls, and distant glowing paper lanterns around a feudal castle compound at night.",
+      "prompt_token": "Moonlit feudal Japanese castle compound at night with dark curved clay-tiled rooftops, cedar perimeter fences, shadowed earthen courtyard, shoji-screened verandas, and faint warm lantern light in the distance",
+      "source": "fact_tracker"
+    },
+    {
+      "id": "bg_mountain_waterfall_snow",
+      "name": "Freezing Mountain Waterfall & Snowy Path",
+      "era": "Sengoku Period",
+      "pages": [
+        42,
+        43
+      ],
+      "description": "[Fact Tracker: Ninjas and Samurai 연계] Icy mountain waterfall plunging over moss-and-snow-covered dark granite boulders surrounded by wintry cedars, used for samurai endurance training.",
+      "prompt_token": "Freezing Japanese mountain waterfall cascading down dark wet granite cliffs framed by snow-dusted cedar branches, cold mist rising over rocky icy pools in pale winter daylight",
+      "source": "fact_tracker"
+    }
+  ]
+}

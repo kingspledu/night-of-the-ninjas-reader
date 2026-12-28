@@ -1,0 +1,89 @@
+{
+  "count": 14,
+  "sheets": [
+    {
+      "id": "nn_c01_jack",
+      "type": "character",
+      "name": "Jack (Night of the Ninjas Wardrobe)",
+      "prompt": "Character consistency reference turnaround sheet on clean neutral light-gray studio backdrop, 3 full-body views side by side (front view, three-quarter view, side profile view) plus 1 upper-body portrait close-up on the right, exact same person across all views: 8-year-old Caucasian American boy Jack (130cm tall), exact same face as Fact Tracker with neatly combed light brown hair and thin round tortoiseshell glasses, curious earnest expression, wearing a navy blue pullover hooded sweatshirt with hood drawstrings and front kangaroo pocket over a red collar peek, long khaki chino pants with side pockets, scuffed gray-white canvas sneakers, and a worn tan canvas backpack. Ultra-realistic 35mm Kodak Vision3 500T / Portra 400 cinematic live-action film still, historically authentic Sengoku-period Japan & Pennsylvania Frog Creek woods, subtle natural film grain, zero anime or cartoon elements, crisp optical sharpness. No text labels."
+    },
+    {
+      "id": "nn_c02_annie",
+      "type": "character",
+      "name": "Annie (Night of the Ninjas Wardrobe)",
+      "prompt": "Character consistency reference turnaround sheet on clean neutral light-gray studio backdrop, 3 full-body views side by side (front view, three-quarter view, side profile view) plus 1 upper-body portrait close-up on the right, exact same person across all views: 7-year-old Caucasian American girl Annie (122cm tall), exact same face as Fact Tracker with shoulder-length wavy golden-blonde hair in loose twin pigtails and bright expressive blue-green eyes, wearing a soft sage-green pullover hooded sweatshirt with hood drawstrings and a roomy front kangaroo pouch pocket (tiny brown field mouse Peanut peeking subtly from pouch), medium-wash blue jeans, white socks and scuffed white canvas sneakers. Ultra-realistic 35mm Kodak Vision3 500T / Portra 400 cinematic live-action film still, historically authentic Sengoku-period Japan & Pennsylvania Frog Creek woods, subtle natural film grain, zero anime or cartoon elements, crisp optical sharpness. No text labels."
+    },
+    {
+      "id": "nn_c03_peanut",
+      "type": "character",
+      "name": "Peanut the Mouse",
+      "prompt": "Photorealistic animal character consistency reference sheet on clean neutral light-gray studio backdrop, 4 angles side by side (front sitting, side profile, three-quarter curious look, macro face close-up), exact same tiny mouse across all views: tiny adorable photorealistic brown wood mouse named Peanut (7cm body length), soft warm chestnut-brown fur, big round dark expressive eyes, delicate pink ears, long thin whiskers, curious alert posture. Ultra-realistic 35mm Kodak Vision3 500T / Portra 400 cinematic live-action film still, historically authentic Sengoku-period Japan & Pennsylvania Frog Creek woods, subtle natural film grain, zero anime or cartoon elements, crisp optical sharpness. No text labels."
+    },
+    {
+      "id": "nn_c04_tall_ninja",
+      "type": "character",
+      "name": "Tall Ninja",
+      "prompt": "Character consistency reference turnaround sheet on clean neutral light-gray studio backdrop, 3 full-body views side by side (front view, three-quarter view, side profile view) plus 1 upper-body portrait close-up on the right, exact same person across all views: tall lean 32-year-old Japanese male ninja (182cm tall), intense calm dark eyes visible above charcoal-black cotton shinobi face mask and headscarf, wearing historically authentic dark charcoal-indigo cotton shinobi jacket and loose hakama trousers tied at shins, cloth hand wraps, split-toe black tabi footwear, straight-hilted sword strapped diagonally across back. Ultra-realistic 35mm Kodak Vision3 500T / Portra 400 cinematic live-action film still, historically authentic Sengoku-period Japan & Pennsylvania Frog Creek woods, subtle natural film grain, zero anime or cartoon elements, crisp optical sharpness. No text labels."
+    },
+    {
+      "id": "nn_c05_short_ninja",
+      "type": "character",
+      "name": "Short Ninja",
+      "prompt": "Character consistency reference turnaround sheet on clean neutral light-gray studio backdrop, 3 full-body views side by side (front view, three-quarter view, side profile view) plus 1 upper-body portrait close-up on the right, exact same person across all views: compact agile 28-year-old Japanese male ninja (162cm tall), sharp focused eyes above dark black cotton shinobi face wrap and headscarf, wearing authentic dark charcoal-black cotton shinobi tunic with chest pocket, bound shin wraps, split-toe black tabi boots, katana sword strapped across back. Ultra-realistic 35mm Kodak Vision3 500T / Portra 400 cinematic live-action film still, historically authentic Sengoku-period Japan & Pennsylvania Frog Creek woods, subtle natural film grain, zero anime or cartoon elements, crisp optical sharpness. No text labels."
+    },
+    {
+      "id": "nn_c06_ninja_master",
+      "type": "character",
+      "name": "The Ninja Master",
+      "prompt": "Character consistency reference turnaround sheet on clean neutral light-gray studio backdrop, 3 full-body views side by side (front view, three-quarter view, side profile view) plus 1 upper-body portrait close-up on the right, exact same person across all views: wise dignified 65-year-old Japanese Ninja Master (170cm tall), weathered serene face, silver-streaked beard and hair tied in traditional topknot, penetrating gentle eyes, wearing dark indigo-black heavy cotton kimono robe with charcoal haori vest and woven obi sash, seated or standing with calm martial stillness. Ultra-realistic 35mm Kodak Vision3 500T / Portra 400 cinematic live-action film still, historically authentic Sengoku-period Japan & Pennsylvania Frog Creek woods, subtle natural film grain, zero anime or cartoon elements, crisp optical sharpness. No text labels."
+    },
+    {
+      "id": "nn_c07_morgan",
+      "type": "character",
+      "name": "Morgan le Fay",
+      "prompt": "Character consistency reference turnaround sheet on clean neutral light-gray studio backdrop, 3 full-body views side by side (front view, three-quarter view, side profile view) plus 1 upper-body portrait close-up on the right, exact same person across all views: graceful enigmatic 38-year-old medieval enchantress librarian Morgan le Fay (168cm tall), long flowing silver-white hair, luminous gentle eyes, wearing deep midnight-blue velvet hooded cloak over silver-embroidered wool gown, holding ancient leather-bound book. Ultra-realistic 35mm Kodak Vision3 500T / Portra 400 cinematic live-action film still, historically authentic Sengoku-period Japan & Pennsylvania Frog Creek woods, subtle natural film grain, zero anime or cartoon elements, crisp optical sharpness. No text labels."
+    },
+    {
+      "id": "nn_lineup_novel_cast",
+      "type": "lineup",
+      "name": "Night of the Ninjas Cast Height Lineup (182cm → 122cm + Peanut)",
+      "prompt": "Full-body height comparison lineup photograph on clean neutral studio backdrop with subtle horizontal height scale lines in background, standing side by side facing forward from tallest on left to shortest on right: 1) 182cm Tall Ninja in dark charcoal shinobi garb, face wrap, sword on back, 2) 170cm 65-year-old Ninja Master in dark indigo kimono and haori vest, 3) 168cm Morgan le Fay with silver-white hair in midnight-blue velvet cloak, 4) 162cm Short Ninja in dark black shinobi tunic and face wrap, 5) 130cm 8-year-old boy Jack with round glasses, navy pullover hoodie, long khaki pants, tan backpack, canvas sneakers, 6) 122cm 7-year-old girl Annie with blonde twin pigtails, sage-green pullover hoodie with tiny brown mouse Peanut peeking from front kangaroo pouch, blue jeans, white sneakers. Exact relative height proportions strictly preserved. Ultra-realistic 35mm Kodak Vision3 500T / Portra 400 cinematic live-action film still, historically authentic Sengoku-period Japan & Pennsylvania Frog Creek woods, subtle natural film grain, zero anime or cartoon elements, crisp optical sharpness. No text labels."
+    },
+    {
+      "id": "nn_bg01_treehouse_woods",
+      "type": "background",
+      "name": "Frog Creek Woods & Magic Tree House",
+      "prompt": "Location consistency 2x2 four-view reference sheet (4 equal panels separated by thin clean white borders: top-left wide establishing shot, top-right dramatic low-angle detail, bottom-left alternate atmosphere angle, bottom-right close environmental texture) of the exact same cinematic location: wooden Magic Tree House perched high in the branches of a giant oak tree in leafy Pennsylvania Frog Creek woods at dusky twilight, hanging rope ladder, cozy wooden interior floor with carved glowing letter M and scattered antique books. Uninhabited location reference without foreground characters. Ultra-realistic 35mm Kodak Vision3 500T / Portra 400 cinematic live-action film still, historically authentic Sengoku-period Japan & Pennsylvania Frog Creek woods, subtle natural film grain, zero anime or cartoon elements, crisp optical sharpness. No text labels."
+    },
+    {
+      "id": "nn_bg02_pine_forest_night",
+      "type": "background",
+      "name": "Moonlit Japanese Mountain Pine Forest",
+      "prompt": "Location consistency 2x2 four-view reference sheet (4 equal panels separated by thin clean white borders: top-left wide establishing shot, top-right dramatic low-angle detail, bottom-left alternate atmosphere angle, bottom-right close environmental texture) of the exact same cinematic location: atmospheric ancient Japanese mountain pine and cedar forest at night illuminated by bright silver moonlight filtering through drifting mist, gnarled mossy pine trunks, shadowy forest floor with ferns and fallen needles. Uninhabited location reference without foreground characters. Ultra-realistic 35mm Kodak Vision3 500T / Portra 400 cinematic live-action film still, historically authentic Sengoku-period Japan & Pennsylvania Frog Creek woods, subtle natural film grain, zero anime or cartoon elements, crisp optical sharpness. No text labels."
+    },
+    {
+      "id": "nn_bg03_icy_stream",
+      "type": "background",
+      "name": "Wild Icy Mountain Stream",
+      "prompt": "Location consistency 2x2 four-view reference sheet (4 equal panels separated by thin clean white borders: top-left wide establishing shot, top-right dramatic low-angle detail, bottom-left alternate atmosphere angle, bottom-right close environmental texture) of the exact same cinematic location: wide rushing icy Japanese mountain stream at night under silver moonlight, foaming white rapids swirling around dark wet granite boulders, overhanging mossy pine branches, cold mist rising from dark water. Uninhabited location reference without foreground characters. Ultra-realistic 35mm Kodak Vision3 500T / Portra 400 cinematic live-action film still, historically authentic Sengoku-period Japan & Pennsylvania Frog Creek woods, subtle natural film grain, zero anime or cartoon elements, crisp optical sharpness. No text labels."
+    },
+    {
+      "id": "nn_bg04_rocky_hillside",
+      "type": "background",
+      "name": "Steep Rocky Mountain Hillside",
+      "prompt": "Location consistency 2x2 four-view reference sheet (4 equal panels separated by thin clean white borders: top-left wide establishing shot, top-right dramatic low-angle detail, bottom-left alternate atmosphere angle, bottom-right close environmental texture) of the exact same cinematic location: steep rocky Japanese mountain hillside at night under cool moonlight, jagged mossy stones, twisted dwarf pines, winding narrow dirt trail overlooking misty dark valley below. Uninhabited location reference without foreground characters. Ultra-realistic 35mm Kodak Vision3 500T / Portra 400 cinematic live-action film still, historically authentic Sengoku-period Japan & Pennsylvania Frog Creek woods, subtle natural film grain, zero anime or cartoon elements, crisp optical sharpness. No text labels."
+    },
+    {
+      "id": "nn_bg05_master_cave",
+      "type": "background",
+      "name": "Ninja Master's Candlelit Mountain Cave",
+      "prompt": "Location consistency 2x2 four-view reference sheet (4 equal panels separated by thin clean white borders: top-left wide establishing shot, top-right dramatic low-angle detail, bottom-left alternate atmosphere angle, bottom-right close environmental texture) of the exact same cinematic location: secluded ancient Japanese mountain stone cave interior at night warmly lit by flickering beeswax candles in iron holders, woven tatami straw mat on rock floor, dramatic warm amber light contrasting with cool blue moonlight at cave mouth. Uninhabited location reference without foreground characters. Ultra-realistic 35mm Kodak Vision3 500T / Portra 400 cinematic live-action film still, historically authentic Sengoku-period Japan & Pennsylvania Frog Creek woods, subtle natural film grain, zero anime or cartoon elements, crisp optical sharpness. No text labels."
+    },
+    {
+      "id": "nn_bg06_samurai_valley_bridge",
+      "type": "background",
+      "name": "Moonlit Valley & Narrow Fallen-Branch Bridge",
+      "prompt": "Location consistency 2x2 four-view reference sheet (4 equal panels separated by thin clean white borders: top-left wide establishing shot, top-right dramatic low-angle detail, bottom-left alternate atmosphere angle, bottom-right close environmental texture) of the exact same cinematic location: dramatic moonlit Japanese mountain gorge at night with a narrow weathered fallen pine tree trunk spanning high across foaming icy rapids, distant warm flickering samurai patrol torches moving through misty valley trees. Uninhabited location reference without foreground characters. Ultra-realistic 35mm Kodak Vision3 500T / Portra 400 cinematic live-action film still, historically authentic Sengoku-period Japan & Pennsylvania Frog Creek woods, subtle natural film grain, zero anime or cartoon elements, crisp optical sharpness. No text labels."
+    }
+  ]
+}
